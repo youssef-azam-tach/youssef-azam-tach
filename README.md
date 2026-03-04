@@ -123,9 +123,3 @@ GPA: **3.16 / 4.00**
 - **ICPC Contestant** — Egyptian Collegiate Programming Contest (2022 & 2023)
 - **GDSC Al-Azhar University** — Core Team (Data Science)
 
----
-
----
-
-⭐ *Feel free to explore my repositories or reach out for collaboration!*
-
