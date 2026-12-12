@@ -1,10 +1,12 @@
 # Hi there! 👋
 
 ## I'm Youssef Azam
-**Data Engineer | Business Intelligence Developer**  
-- Egypt (Giza)  
-- youssefazam99@gmail.com  
-- [LinkedIn]([[https://www.linkedin.com/in/youssef-azam-%F0%93%82%86-a36816231/]) | [Portfolio](https://youssef-azam.github.io/YoussefAzam_Portfolio/#header)
+
+**Data Engineer | Business Intelligence Developer**
+
+- Egypt (Giza)
+- youssefazam99@gmail.com
+- [LinkedIn](https://www.linkedin.com/in/youssef-azam-a36816231/) | [Portfolio](https://youssef-azam.github.io/YoussefAzam_Portfolio/#header)
 
 ---
 
